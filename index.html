@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XV Sofi</title>
+<meta name="theme-color" content="#f7dcd5">
+<meta name="color-scheme" content="only light">
+<meta name="darkreader-lock">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+<!-- ================= PORTADA ================= -->
+<header class="hero" id="home">
+  <div class="stage">
+    <picture>
+      <source media="(min-width:600px)" srcset="assets/play-ancho.webp">
+      <img src="assets/play-alto.webp" alt="Dale play para comenzar" fetchpriority="high">
+    </picture>
+
+    <div class="hero-box" id="player">
+      <a href="#fecha" class="start" id="startBtn">Toca para comenzar</a>
+    </div>
+  </div>
+  <audio id="audio" loop preload="metadata" src="assets/musica.mp3"></audio>
+</header>
+
+<main>
+
+<!-- ================= FECHA ================= -->
+<section class="date-hero" id="fecha">
+  <div class="stage">
+    <picture>
+      <source media="(min-width:900px)" srcset="assets/xv-ancho.webp">
+      <source media="(min-width:560px)" srcset="assets/xv-medio.jpg">
+      <img src="assets/xv-alto.webp" alt="XV Sofi" loading="lazy">
+    </picture>
+    <div class="date-text" data-anim="down">
+      <h2 id="fechaLarga"></h2>
+    </div>
+  </div>
+</section>
+
+<section class="band pink countdown-band">
+  <p class="aboreto big" data-anim="up">falta muy poco</p>
+  <div class="countdown" aria-live="off" data-anim="zoom" data-delay="150">
+    <div><b id="cd-d">0</b><span>días</span></div>
+    <div><b id="cd-h">0</b><span>horas</span></div>
+    <div><b id="cd-m">00</b><span>min</span></div>
+    <div><b id="cd-s">00</b><span>seg</span></div>
+  </div>
+</section>
+
+<!-- ================= ITINERARIO ================= -->
+<section class="band cream" id="itinerario">
+  <img class="flourish" src="assets/flourish-1.webp" alt="" data-anim="fade" loading="lazy">
+  <h2 class="aboreto title" data-anim="up">Itinerario de la fiesta</h2>
+  <p class="lead" data-anim="up" data-delay="100">Estos son algunos momentos<br>que vamos a compartir</p>
+
+  <div class="steps">
+    <article class="step" data-anim="up" data-delay="0">
+      <img class="float" src="assets/maleta.png" alt="Valija rosa" loading="lazy">
+      <p class="hour aboreto"><b>12</b><span>pm</span></p>
+      <p class="what">Llegada y<br>recepción</p>
+    </article>
+    <article class="step" data-anim="up" data-delay="180">
+      <img class="float f2" src="assets/plato.png" alt="Plato con moño" loading="lazy">
+      <p class="hour aboreto"><b>14</b><span>pm</span></p>
+      <p class="what">Almuerzo</p>
+    </article>
+    <article class="step" data-anim="up" data-delay="360">
+      <img class="sway" src="assets/disco.png" alt="Bola disco con moño" loading="lazy">
+      <p class="hour aboreto"><b>18</b><span>pm</span></p>
+      <p class="what">Fin de fiesta</p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= DRESSCODE ================= -->
+<section class="band pink" id="dresscode">
+  <h2 class="aboreto title" data-anim="up">Dresscode</h2>
+  <p class="what strong" data-anim="up" data-delay="100">Formal - Elegante</p>
+  <p class="lead" data-anim="up" data-delay="180">Colores claros y tonos tierra.</p>
+  <div class="crossfade" data-anim="zoom" data-delay="200">
+    <img src="assets/outfit-botas.webp" alt="Vestido, blazer y botas western" loading="lazy">
+  </div>
+  <p class="avoid" data-anim="up" data-delay="250">EVITAR ROSA, CREMA Y BLANCO</p>
+</section>
+
+<!-- ================= UBICACIÓN ================= -->
+<section class="band cream" id="ubicacion">
+  <h2 class="aboreto title" data-anim="up">Ubicación</h2>
+  <p class="lead" data-anim="up" data-delay="100">Te espero el 13/03/2027 a las 12:00 pm.</p>
+  <div class="map" data-anim="zoom" data-delay="150">
+    <img src="assets/mapa.webp" alt="Mapa del lugar" loading="lazy">
+    <span class="ping" aria-hidden="true"></span>
+  </div>
+  <p class="what strong" data-anim="up">En Wyndham Garden Luján</p>
+  <p class="lead" data-anim="up" data-delay="80">Ruta No 6 y Rio, B6708 Luján,<br>Provincia de Buenos Aires</p>
+  <a class="btn" id="mapsBtn" target="_blank" rel="noopener" data-anim="up" data-delay="120">Ver en Maps</a>
+</section>
+
+<!-- ================= HOSPEDAJE ================= -->
+<section class="band pink" id="hospedaje">
+  <h2 class="aboreto title" data-anim="up">hospedaje</h2>
+  <img class="keychain" src="assets/llavero.webp" alt="Llavero SOFI XV" loading="lazy" data-anim="down">
+  <p class="what strong" data-anim="up">Disfrutá de una tarifa especial en Wyndham Garden</p>
+  <p class="lead" data-anim="up" data-delay="80">Reservá directamente desde la web del hotel<br>utilizando el código de descuento:</p>
+  <button class="code" id="hoCodigo" type="button" data-anim="zoom" data-delay="120" title="Copiar código"><span id="hoCodigoTxt"></span><i>Copiar</i></button>
+  <a class="btn" id="hotelBtn" target="_blank" rel="noopener" data-anim="up" data-delay="160">Reservar hotel</a>
+</section>
+
+<!-- ================= REGALOS ================= -->
+<section class="band cream" id="regalos">
+  <h2 class="aboreto title" data-anim="up">Regalos</h2>
+  <img class="gifts bob" src="assets/regalos.png" alt="Regalos con lazos" loading="lazy" data-anim="zoom">
+  <p class="lead narrow" data-anim="up" data-delay="100">Tenerte conmigo en este día tan especial es mi mejor regalo. Pero si querés tener un detalle, te dejo esta opción.</p>
+  <button class="code" id="reAlias" type="button" data-anim="zoom" data-delay="150" title="Copiar alias"><span id="reAliasTxt"></span><i>Copiar</i></button>
+</section>
+
+<!-- ================= ASISTENCIA ================= -->
+<section class="band pink" id="asistencia">
+  <img class="hat wiggle" src="assets/sombrero.png" alt="Sombrero con moño" loading="lazy" data-anim="down">
+  <h2 class="aboreto title" data-anim="up">¿Asistís a la fiesta?<span class="req">*</span></h2>
+
+  <form id="rsvp" novalidate data-anim="up" data-delay="100">
+    <fieldset class="choices">
+      <label class="choice"><input type="radio" name="asiste" value="si"><span>¡Sí, ahí estaré!</span></label>
+      <label class="choice"><input type="radio" name="asiste" value="no"><span>No voy a poder asistir.</span></label>
+    </fieldset>
+
+    <div class="age-block">
+      <p class="q">¿Sos niño o adulto?*</p>
+      <div class="slider-toggle" id="ageToggle" role="radiogroup" aria-label="¿Sos niño o adulto?" data-value="adulto">
+        <span class="thumb" aria-hidden="true"></span>
+        <label><input type="radio" name="edad" value="adulto" checked><span>Adulto</span></label>
+        <label><input type="radio" name="edad" value="nino"><span>Niño</span></label>
+      </div>
+    </div>
+
+    <div class="kid-extra" id="kidExtra" aria-hidden="true">
+      <div class="kid-inner">
+        <p class="q">¿Necesitás transporte para llegar a la fiesta?</p>
+        <div class="yesno">
+          <label class="choice"><input type="radio" name="transporte" value="si"><span>Sí, necesito</span></label>
+          <label class="choice"><input type="radio" name="transporte" value="no"><span>No, ya tengo cómo llegar</span></label>
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <label>Nombre*<input name="nombre" required autocomplete="given-name"></label>
+      <label>Apellido*<input name="apellido" required autocomplete="family-name"></label>
+    </div>
+    <div class="field">
+      <span class="q" id="dietaLabel">¿Alguna dieta especial?*</span>
+      <div class="dropdown" id="dietaDd">
+        <input type="hidden" name="dieta" id="dietaVal" required>
+        <button type="button" class="dd-btn" id="dietaBtn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="dietaLabel dietaBtn">
+          <span class="dd-text" id="dietaText"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="dd-list" id="dietaList" role="listbox" tabindex="-1" aria-labelledby="dietaLabel">
+          <li role="option" data-value="Nada / Como de todo">Nada / Como de todo</li>
+          <li role="option" data-value="Vegetariano">Vegetariano</li>
+          <li role="option" data-value="Vegano">Vegano</li>
+          <li role="option" data-value="Celíaco">Celíaco</li>
+        </ul>
+      </div>
+    </div>
+    <label>¿Qué canción no puede faltar?<input name="cancion"></label>
+    <label>Dejame un mensajito<textarea name="mensaje" rows="3"></textarea></label>
+    <button class="btn solid" type="submit">Enviar</button>
+    <p class="form-msg" id="formMsg" role="status"></p>
+  </form>
+</section>
+
+<!-- ================= CARRUSEL ================= -->
+<section class="band cream gallery" id="fotos">
+  <img class="flourish" src="assets/flourish-2.webp" alt="" data-anim="fade" loading="lazy">
+  <h2 class="aboreto title" data-anim="up">Un poquito de mí</h2>
+  <div class="carousel" id="carousel" data-anim="zoom" data-delay="100" aria-roledescription="carrusel">
+    <div class="track" id="track">
+      <figure class="slide"><img src="assets/foto-1.jpg" alt="Sofi con su caballo, sentadas en el pasto" loading="lazy"></figure>
+      <figure class="slide"><img src="assets/foto-2.jpg" alt="Sofi abrazando a su caballo" loading="lazy"></figure>
+      <figure class="slide"><img src="assets/foto-3.jpg" alt="Sofi montando en una competencia" loading="lazy"></figure>
+      <figure class="slide"><img src="assets/foto-4.jpg" alt="Sofi dándole un beso a su caballo" loading="lazy"></figure>
+    </div>
+    <button class="nav prev" id="prev" type="button" aria-label="Anterior">‹</button>
+    <button class="nav next" id="next" type="button" aria-label="Siguiente">›</button>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<!-- ================= CIERRE ================= -->
+<section class="band pink closing">
+  <img class="hang" src="assets/disco-cinta.webp" alt="" loading="lazy" data-anim="down">
+  <p class="aboreto big" data-anim="up">Sólo faltas vos,<br>¿venís?</p>
+  <img class="mono shimmer" src="assets/monograma.png" alt="XV Sofi" loading="lazy" data-anim="zoom" data-delay="150">
+  <p class="aboreto te-espero" data-anim="up" data-delay="250">Te espero</p>
+</section>
+
+</main>
+
+<button class="fab top" id="toTop" type="button" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24"><path d="M5 15l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+<button class="fab music" id="musicFab" type="button" aria-label="Música">
+  <span class="eq"><i></i><i></i><i></i></span>
+</button>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
